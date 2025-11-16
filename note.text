@@ -1,0 +1,21 @@
+animation part
+search - "npmjs.com" in this search "sheryjs"
+
+then go to - installation 
+go - OR CDN version form unpkg
+
+copy CDN and paste in html file top in upper side of style sheet
+
+then copy javascript CDN and paste it in html file upper side of </body> 
+
+then go required libraries in sheryjs
+
+copy which is required for your animation and paste it where this scripts CDN are pasted before
+
+
+In javascript file
+
+add this line - Shery.imageEffect( "#back" , {style: 5, debug: true, gooey: true})
+
+first we call element which is - (#back)
+then configrations(settings) - 
